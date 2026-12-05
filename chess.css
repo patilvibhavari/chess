@@ -1,10 +1,4 @@
-
-/* ==========================================
-   CHESS ARENA - COMPLETE CSS
-========================================== */
-
-
-/* 1. GENERAL SETTINGS */
+/* GENERAL SETTINGS */
 
 * {
     margin: 0;
@@ -28,16 +22,10 @@ a {
     color: inherit;
 }
 
-button {
-    cursor: pointer;
-    font-family: inherit;
-}
 
-
-/* 2. NAVIGATION BAR */
+/* NAVIGATION */
 
 header {
-    width: 100%;
     background: #142820;
     position: sticky;
     top: 0;
@@ -47,10 +35,10 @@ header {
 .navbar {
     max-width: 1250px;
     margin: auto;
-    padding: 15px 25px;
+    padding: 18px 30px;
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
 }
 
 .logo {
@@ -66,7 +54,7 @@ header {
 }
 
 .nav-links a {
-    color: #dddddd;
+    color: #d5ded7;
     font-size: 15px;
     transition: 0.3s;
 }
@@ -75,56 +63,36 @@ header {
     color: #81c784;
 }
 
-.nav-buttons {
-    display: flex;
-    gap: 12px;
-}
-
-.login-btn,
-.signup-btn {
-    padding: 10px 22px;
-    border-radius: 8px;
-    font-weight: bold;
-    border: none;
-}
-
-.login-btn {
-    background: transparent;
-    color: white;
-    border: 1px solid #81c784;
-}
-
-.signup-btn {
+.nav-btn {
     background: #81c784;
     color: #102019;
+    padding: 10px 22px;
+    border-radius: 7px;
+    font-weight: bold;
 }
 
-.login-btn:hover {
-    background: #294b38;
-}
-
-.signup-btn:hover {
+.nav-btn:hover {
     background: #a5d6a7;
 }
 
 .menu-btn {
     display: none;
-    background: transparent;
     color: white;
-    font-size: 25px;
+    background: transparent;
     border: none;
+    font-size: 25px;
 }
 
 
-/* 3. HERO SECTION */
+/* HERO SECTION */
 
 .hero {
-    min-height: 520px;
-    padding: 80px 10%;
+    min-height: 580px;
+    padding: 75px 9%;
     display: flex;
-    align-items: center;
     justify-content: space-between;
-    gap: 40px;
+    align-items: center;
+    gap: 50px;
     background: linear-gradient(120deg, #10251d, #1d3b2c);
 }
 
@@ -137,11 +105,11 @@ header {
     font-size: 13px;
     font-weight: bold;
     letter-spacing: 3px;
-    margin-bottom: 15px;
+    margin-bottom: 18px;
 }
 
 .hero h1 {
-    font-size: clamp(38px, 5vw, 62px);
+    font-size: clamp(40px, 5vw, 65px);
     line-height: 1.15;
     margin-bottom: 22px;
 }
@@ -150,7 +118,7 @@ header {
     color: #81c784;
 }
 
-.hero-content > p:not(.tagline) {
+.hero-description {
     color: #c5d2ca;
     font-size: 17px;
     max-width: 520px;
@@ -161,7 +129,7 @@ header {
     display: inline-block;
     background: #81c784;
     color: #102019;
-    padding: 13px 26px;
+    padding: 14px 26px;
     border-radius: 8px;
     font-weight: bold;
     transition: 0.3s;
@@ -172,241 +140,109 @@ header {
     transform: translateY(-3px);
 }
 
-.hero-image {
-    width: 330px;
-    height: 330px;
-    border-radius: 50%;
-    background: #294b38;
+
+/* HERO STATS */
+
+.hero-stats {
     display: flex;
-    align-items: center;
-    justify-content: center;
-    box-shadow: 0 0 60px rgba(129, 199, 132, 0.15);
+    gap: 45px;
+    margin-top: 45px;
 }
 
-.hero-chess-icon {
-    font-size: 190px;
-    color: #f0e5cb;
+.hero-stats h3 {
+    font-size: 27px;
+    color: #81c784;
 }
 
-
-/* 4. SECTION HEADINGS */
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 35px;
-}
-
-.section-heading h2 {
-    font-size: 34px;
-    margin-bottom: 10px;
-}
-
-.section-heading > p:not(.tagline) {
+.hero-stats p {
     color: #b7c4bc;
+    font-size: 13px;
 }
 
 
-/* 5. PLAY SECTION */
+/* CHESSBOARD IMAGE */
+
+.hero-visual {
+    width: 430px;
+    max-width: 100%;
+    flex-shrink: 0;
+}
+
+.chess-image {
+    width: 100%;
+    display: block;
+    border: 6px solid #294b38;
+    border-radius: 12px;
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.35);
+}
+
+
+/* PLAY SECTION */
 
 .play-section {
-    padding: 65px 20px;
+    padding: 90px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
     background: #0d1b17;
 }
 
-.game-container {
-    width: 100%;
-    max-width: 600px;
-    margin: 30px auto;
-    padding: 25px;
-    background: #192e24;
-    border: 1px solid #345441;
-    border-radius: 15px;
-    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+.play-content {
+    max-width: 550px;
 }
 
-.game-info {
-    text-align: center;
+.play-content h2 {
+    font-size: 38px;
+    line-height: 1.2;
     margin-bottom: 20px;
 }
 
-.game-info h3 {
-    font-size: 23px;
-    margin-bottom: 5px;
-}
-
-.game-info p {
+.play-content p:not(.tagline) {
     color: #bdcabe;
-    font-size: 14px;
+    margin-bottom: 28px;
 }
 
+.play-image {
+    width: 320px;
+    max-width: 100%;
+}
 
-/* 6. SCOREBOARD */
-
-.scoreboard {
-    max-width: 480px;
-    margin: 20px auto;
-    padding: 15px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 12px;
-    background: #102019;
-    border: 1px solid #45664f;
+.play-image img {
+    width: 100%;
+    display: block;
     border-radius: 12px;
+    border: 4px solid #294b38;
+}
+
+
+/* SECTION HEADINGS */
+
+.section-heading {
     text-align: center;
+    margin-bottom: 50px;
 }
 
-.score-item {
-    padding: 10px 5px;
-    background: #203a2c;
-    border-radius: 9px;
+.section-heading h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
 }
 
-.score-piece {
-    font-size: 28px;
-}
-
-.white-score {
-    color: #ffffff;
-    text-shadow: 1px 1px 3px #777;
-}
-
-.black-score {
-    color: #111111;
-    text-shadow: 0 0 2px white;
-}
-
-.score-item p {
-    color: #c5d2ca;
-    font-size: 12px;
-    margin: 5px 0;
-}
-
-.score-item h2 {
-    color: #81c784;
-    font-size: 26px;
+.section-heading > p:not(.tagline) {
+    color: #bdcabe;
 }
 
 
-/* 7. CHESSBOARD */
-
-.chessboard {
-    width: min(90vw, 480px);
-    height: auto;
-    aspect-ratio: 1 / 1;
-    margin: 20px auto;
-    display: grid;
-    grid-template-columns: repeat(8, 1fr);
-    grid-template-rows: repeat(8, 1fr);
-    border: 5px solid #294b38;
-    border-radius: 3px;
-    overflow: hidden;
-}
-
-.square {
-    aspect-ratio: 1 / 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: clamp(20px, 5vw, 38px);
-    cursor: pointer;
-    user-select: none;
-    transition: background 0.15s;
-}
-
-.square.light {
-    background: #eee4cc;
-}
-
-.square.dark {
-    background: #648b72;
-}
-
-.square:hover {
-    filter: brightness(1.1);
-}
-
-/* White chess pieces */
-
-.white-piece {
-    color: #ffffff !important;
-    -webkit-text-fill-color: #ffffff !important;
-    text-shadow: 1px 2px 3px #555555;
-}
-
-/* Black chess pieces */
-
-.black-piece {
-    color: #111111 !important;
-    -webkit-text-fill-color: #111111 !important;
-    text-shadow: 1px 1px 2px #999999;
-}
-
-/* Selected piece */
-
-.square.selected {
-    background: #e6d34f !important;
-}
-
-/* Possible moves */
-
-.square.target {
-    background: #a5d6a7 !important;
-}
-
-
-/* 8. BOARD BUTTONS */
-
-.board-controls {
-    text-align: center;
-    margin-top: 20px;
-}
-
-.board-controls button {
-    padding: 11px 17px;
-    margin: 5px;
-    border: none;
-    border-radius: 7px;
-    font-size: 14px;
-    font-weight: bold;
-    background: #81c784;
-    color: #102019;
-    transition: 0.3s;
-}
-
-.board-controls button:hover {
-    background: #a5d6a7;
-    transform: translateY(-2px);
-}
-
-#computerBtn {
-    background: #294b38;
-    color: white;
-    border: 1px solid #81c784;
-}
-
-#computerBtn:hover {
-    background: #81c784;
-    color: #102019;
-}
-
-#boardMessage {
-    margin-top: 12px;
-    color: #d8e6d9;
-    font-size: 15px;
-    font-weight: bold;
-}
-
-
-/* 9. FEATURES SECTION */
+/* FEATURES SECTION */
 
 .features-section {
-    padding: 75px 8%;
+    padding: 85px 8%;
     background: #142820;
 }
 
 .features-grid {
     max-width: 1150px;
-    margin: 40px auto 0;
+    margin: auto;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 22px;
@@ -415,8 +251,8 @@ header {
 .feature-card {
     background: #203a2c;
     border: 1px solid #355541;
-    border-radius: 12px;
-    padding: 30px 20px;
+    border-radius: 13px;
+    padding: 32px 20px;
     text-align: center;
     transition: 0.3s;
     cursor: pointer;
@@ -429,167 +265,119 @@ header {
 }
 
 .feature-icon {
-    font-size: 42px;
-    margin-bottom: 15px;
+    font-size: 45px;
+    margin-bottom: 18px;
 }
 
 .feature-card h3 {
-    font-size: 19px;
-    margin-bottom: 10px;
+    font-size: 20px;
+    margin-bottom: 12px;
 }
 
 .feature-card p {
     color: #c1cec4;
     font-size: 14px;
+    line-height: 1.7;
 }
 
 
-/* 10. ABOUT SECTION */
+/* ABOUT SECTION */
 
 .about-section {
-    padding: 85px 12%;
-    text-align: center;
+    padding: 90px 12%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
     background: #0d1b17;
 }
 
-.about-section > div {
+.about-content {
     max-width: 750px;
-    margin: auto;
 }
 
-.about-section h2 {
-    font-size: 35px;
+.about-content h2 {
+    font-size: 40px;
     margin-bottom: 20px;
 }
 
-.about-section p:not(.tagline) {
+.about-content p:not(.tagline) {
     color: #bdcabe;
     font-size: 16px;
 }
 
+.about-symbol {
+    font-size: 180px;
+    color: #81c784;
+}
 
-/* 11. CALL TO ACTION */
+
+/* CALL TO ACTION */
 
 .cta-section {
-    padding: 65px 20px;
+    padding: 75px 20px;
     text-align: center;
     background: #203a2c;
 }
 
 .cta-section h2 {
-    font-size: 34px;
-    margin-bottom: 12px;
+    font-size: 38px;
+    margin-bottom: 15px;
 }
 
-.cta-section p {
+.cta-section p:not(.tagline) {
     color: #c5d2ca;
-    margin-bottom: 25px;
+    margin-bottom: 28px;
 }
 
 
-/* 12. FOOTER */
+/* FOOTER */
 
 footer {
     background: #09140f;
     text-align: center;
-    padding: 35px 20px;
+    padding: 40px 20px;
     color: #b7c4bc;
 }
 
 .footer-logo {
     color: white;
-    font-size: 24px;
+    font-size: 25px;
     font-weight: bold;
     margin-bottom: 8px;
 }
 
-footer p {
-    font-size: 13px;
-    margin-top: 5px;
-}
-
-
-/* 13. LOGIN / SIGNUP MODAL */
-
-.modal {
-    display: none;
-    position: fixed;
-    z-index: 2000;
-    inset: 0;
-    background: rgba(0, 0, 0, 0.75);
-    align-items: center;
+.footer-links {
+    display: flex;
     justify-content: center;
-    padding: 20px;
+    gap: 25px;
+    margin: 22px 0;
 }
 
-.modal-content {
-    width: 100%;
-    max-width: 380px;
-    background: #203a2c;
-    border: 1px solid #81c784;
-    border-radius: 15px;
-    padding: 35px 25px;
-    position: relative;
-    text-align: center;
+.footer-links a {
+    font-size: 14px;
 }
 
-.modal-content h2 {
-    margin-bottom: 25px;
+.footer-links a:hover {
+    color: #81c784;
 }
 
-.modal-content input {
-    display: block;
-    width: 100%;
-    padding: 13px;
-    margin: 12px 0;
-    background: #102019;
-    border: 1px solid #55745e;
-    border-radius: 7px;
-    color: white;
-    outline: none;
-}
-
-.modal-content input:focus {
-    border-color: #81c784;
-}
-
-#modalSubmit {
-    width: 100%;
-    padding: 13px;
-    margin-top: 15px;
-    background: #81c784;
-    color: #102019;
-    border: none;
-    border-radius: 7px;
-    font-weight: bold;
-}
-
-.close-modal {
-    position: absolute;
-    right: 15px;
-    top: 10px;
-    border: none;
-    background: transparent;
-    color: white;
-    font-size: 28px;
+.copyright {
+    font-size: 12px;
+    color: #87968c;
 }
 
 
-/* 14. TABLET RESPONSIVE DESIGN */
+/* TABLET RESPONSIVE */
 
-@media (max-width: 900px) {
+@media (max-width: 950px) {
 
     .hero {
         padding: 65px 6%;
     }
 
-    .hero-image {
-        width: 250px;
-        height: 250px;
-    }
-
-    .hero-chess-icon {
-        font-size: 145px;
+    .hero-visual {
+        width: 350px;
     }
 
     .features-grid {
@@ -598,12 +386,12 @@ footer p {
 }
 
 
-/* 15. MOBILE RESPONSIVE DESIGN */
+/* MOBILE RESPONSIVE */
 
 @media (max-width: 650px) {
 
     .navbar {
-        padding: 13px 18px;
+        padding: 15px 20px;
         flex-wrap: wrap;
     }
 
@@ -611,17 +399,12 @@ footer p {
         font-size: 22px;
     }
 
-    .nav-buttons {
-        gap: 7px;
-    }
-
-    .nav-buttons button {
-        padding: 8px 12px;
-        font-size: 12px;
-    }
-
     .menu-btn {
         display: block;
+    }
+
+    .nav-btn {
+        display: none;
     }
 
     .nav-links {
@@ -647,50 +430,61 @@ footer p {
         padding: 55px 20px;
     }
 
-    .hero-content > p:not(.tagline) {
+    .hero-description {
         font-size: 15px;
     }
 
-    .hero-image {
-        width: 190px;
-        height: 190px;
+    .hero-stats {
+        justify-content: center;
+        gap: 35px;
     }
 
-    .hero-chess-icon {
-        font-size: 110px;
+    .hero-visual {
+        width: 100%;
+        max-width: 380px;
+    }
+
+    .play-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 20px;
+    }
+
+    .play-content h2 {
+        font-size: 30px;
+    }
+
+    .play-image {
+        width: 280px;
     }
 
     .section-heading h2 {
-        font-size: 27px;
-    }
-
-    .game-container {
-        padding: 12px;
-    }
-
-    .chessboard {
-        width: min(88vw, 400px);
-    }
-
-    .square {
-        font-size: clamp(18px, 7vw, 32px);
-    }
-
-    .scoreboard {
-        gap: 6px;
-        padding: 8px;
-    }
-
-    .score-item p {
-        font-size: 10px;
+        font-size: 28px;
     }
 
     .features-grid {
         grid-template-columns: 1fr;
     }
 
-    .about-section h2,
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 25px;
+    }
+
+    .about-content h2 {
+        font-size: 30px;
+    }
+
+    .about-symbol {
+        font-size: 120px;
+    }
+
     .cta-section h2 {
-        font-size: 27px;
+        font-size: 28px;
+    }
+
+    .footer-links {
+        gap: 15px;
     }
 }
