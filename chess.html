@@ -1,10 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Chess Arena | Play Chess Online</title>
+
     <link rel="stylesheet" href="chess.css">
 </head>
 
@@ -13,7 +15,10 @@
     <!-- NAVIGATION BAR -->
     <header>
         <nav class="navbar">
-            <div class="logo">♟ Chess Arena</div>
+
+            <a href="#home" class="logo">♟ Chess Arena</a>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
 
             <ul class="nav-links" id="navLinks">
                 <li><a href="#home">Home</a></li>
@@ -22,178 +27,228 @@
                 <li><a href="#about">About</a></li>
             </ul>
 
-            <div class="nav-buttons">
-                <button class="login-btn" id="loginBtn">Log In</button>
-                <button class="signup-btn" id="signupBtn">Sign Up</button>
-            </div>
+            <a href="#features" class="nav-btn">Get Started</a>
 
-            <button class="menu-btn" id="menuBtn">☰</button>
         </nav>
     </header>
 
+
     <!-- HERO SECTION -->
     <section class="hero" id="home">
+
         <div class="hero-content">
+
             <p class="tagline">WELCOME TO CHESS ARENA</p>
 
-            <h1>Make Your Move.<br>
+            <h1>
+                Make Your Move.<br>
                 <span>Master the Game.</span>
             </h1>
 
-            <p>
-                Challenge your mind, improve your strategy and
-                enjoy the world of chess. Play with friends or
-                challenge the computer!
+            <p class="hero-description">
+                Challenge your mind, discover new strategies
+                and experience the exciting world of chess.
+                Every great player starts with a single move.
             </p>
 
-            <a href="#play" class="hero-btn">Play Chess Now →</a>
+            <a href="#features" class="hero-btn">
+                Explore Chess Arena →
+            </a>
+
+            <div class="hero-stats">
+
+                <div>
+                    <h3>64</h3>
+                    <p>Squares</p>
+                </div>
+
+                <div>
+                    <h3>32</h3>
+                    <p>Pieces</p>
+                </div>
+
+                <div>
+                    <h3>∞</h3>
+                    <p>Possibilities</p>
+                </div>
+
+            </div>
+
         </div>
 
-        <div class="hero-image">
-            <div class="hero-chess-icon">♛</div>
+
+        <!-- CHESSBOARD IMAGE -->
+        <div class="hero-visual">
+
+            <img
+                src="chessboard.webp"
+                alt="Chessboard with black and white chess pieces"
+                class="chess-image"
+            >
+
         </div>
+
     </section>
 
-    <!-- CHESSBOARD SECTION -->
+
+    <!-- PLAY SECTION -->
     <section class="play-section" id="play">
 
-        <div class="section-heading">
-            <p class="tagline">LET'S PLAY</p>
-            <h2>Ready for a Challenge?</h2>
-            <p>Choose your moves and show your chess skills.</p>
-        </div>
+        <div class="play-content">
 
-        <div class="game-container">
+            <p class="tagline">THE GAME OF STRATEGY</p>
 
-            <div class="game-info">
-                <h3>♟ Chess Game</h3>
-                <p>Play against a friend or the computer.</p>
-            </div>
+            <h2>One Board. Endless Possibilities.</h2>
 
-        
-<!-- SCOREBOARD -->
-<div class="scoreboard">
-    <div class="score-item">
-        <span class="score-piece white-score">♔</span>
-        <p>White Wins</p>
-        <h2 id="whiteScore">0</h2>
-    </div>
+            <p>
+                Chess is more than just a game. It is a journey
+                of patience, intelligence, creativity and strategy.
+                Plan your moves and think ahead.
+            </p>
 
-    <div class="score-item">
-        <span class="score-piece black-score">♚</span>
-        <p>Black Wins</p>
-        <h2 id="blackScore">0</h2>
-    </div>
-
-    <div class="score-item">
-        <span class="score-piece">🤝</span>
-        <p>Draws</p>
-        <h2 id="drawScore">0</h2>
-    </div>
-</div>
-
-
-            <div class="chessboard" id="chessboard">
-                <!-- Chessboard generated using JavaScript -->
-            </div>
-
-            <div class="board-controls">
-                <button id="resetBoard">↻ Reset Board</button>
-
-                <button id="computerBtn">
-                    🤖 Play with Computer
-                </button>
-
-                <p id="boardMessage">White to move</p>
-            </div>
+            <a href="#features" class="hero-btn">
+                Discover More →
+            </a>
 
         </div>
+
+        <div class="play-image">
+            <img
+                src="chessboard.webp"
+                alt="Chess pieces arranged on a chessboard"
+            >
+        </div>
+
     </section>
+
 
     <!-- FEATURES SECTION -->
     <section class="features-section" id="features">
 
         <div class="section-heading">
+
             <p class="tagline">EXPLORE CHESS ARENA</p>
+
             <h2>Everything You Need to Improve</h2>
+
+            <p>
+                Discover tools and experiences designed
+                for every chess enthusiast.
+            </p>
+
         </div>
+
 
         <div class="features-grid">
 
             <div class="feature-card">
                 <div class="feature-icon">♟</div>
                 <h3>Play Online</h3>
-                <p>Enjoy chess and challenge your friends.</p>
+                <p>
+                    Explore online chess and enjoy exciting
+                    matches with players around the world.
+                </p>
             </div>
+
 
             <div class="feature-card">
                 <div class="feature-icon">🧩</div>
                 <h3>Chess Puzzles</h3>
-                <p>Improve your thinking with chess challenges.</p>
+                <p>
+                    Challenge your brain with puzzles
+                    and improve your problem-solving skills.
+                </p>
             </div>
+
 
             <div class="feature-card">
                 <div class="feature-icon">🎓</div>
                 <h3>Learn Chess</h3>
-                <p>Understand strategies and become a better player.</p>
+                <p>
+                    Learn new strategies, understand
+                    the rules and improve your game.
+                </p>
             </div>
+
 
             <div class="feature-card">
                 <div class="feature-icon">🏆</div>
                 <h3>Tournaments</h3>
-                <p>Compete, practise and test your skills.</p>
+                <p>
+                    Discover competitive chess and
+                    experience the thrill of tournaments.
+                </p>
             </div>
 
         </div>
+
     </section>
+
 
     <!-- ABOUT SECTION -->
     <section class="about-section" id="about">
-        <div>
+
+        <div class="about-content">
+
             <p class="tagline">ABOUT CHESS ARENA</p>
+
             <h2>Think Smart. Play Better.</h2>
 
             <p>
-                Chess Arena is designed for chess lovers who want
-                to enjoy the game and improve their skills.
-                Whether you are a beginner or an experienced player,
-                there is always something new to learn.
+                Chess Arena is a chess-inspired platform
+                created for people who love strategy and
+                intellectual challenges. Whether you are
+                a beginner or an experienced player,
+                there is always something new to discover.
             </p>
+
         </div>
+
+        <div class="about-symbol">♞</div>
+
     </section>
+
 
     <!-- CALL TO ACTION -->
     <section class="cta-section">
-        <h2>Your Next Move Starts Here!</h2>
-        <p>Start playing and discover the power of strategy.</p>
-        <a href="#play" class="hero-btn">Start Playing →</a>
+
+        <p class="tagline">YOUR CHESS JOURNEY STARTS HERE</p>
+
+        <h2>Ready to Make Your Move?</h2>
+
+        <p>
+            Explore the world of chess and unlock
+            your strategic potential.
+        </p>
+
+        <a href="#home" class="hero-btn">
+            Explore Now →
+        </a>
+
     </section>
+
 
     <!-- FOOTER -->
     <footer>
+
         <div class="footer-logo">♟ Chess Arena</div>
+
         <p>Play. Learn. Improve.</p>
-        <p>© 2026 Chess Arena. All Rights Reserved.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </div>
+
+        <p class="copyright">
+            ©️ 2026 Chess Arena. All Rights Reserved.
+        </p>
+
     </footer>
 
-    <!-- LOGIN / SIGNUP MODAL -->
-    <div class="modal" id="authModal">
-        <div class="modal-content">
-            <button class="close-modal" id="closeModal">×</button>
-            <h2 id="modalTitle">Welcome Back!</h2>
 
-            <input type="text" placeholder="Enter your username">
-            <input type="password" placeholder="Enter your password">
-
-            <button id="modalSubmit">Continue</button>
-        </div>
-    </div>
-
-    <!-- CHESS.JS LIBRARY -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.10.3/chess.min.js"></script>
-
-    <!-- YOUR JAVASCRIPT FILE -->
-    <script src="chess.js"></script>
+    <script src="script.js"></script>
 
 </body>
 </html>
